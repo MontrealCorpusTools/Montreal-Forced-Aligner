@@ -14,9 +14,6 @@ phonetic transcription. The model is generated using the :xref:`pynini` package,
 files. The implementation is based on that in the `Sigmorphon 2020 G2P task baseline`_.
 The G2P model output will be a .zip file like the acoustic model generated from alignment.
 
-
-See :ref:`g2p_model_training_example` for an example of how to train a G2P model with a premade toy example.
-
 .. note::
 
    As of version 2.0.6, users on Windows can run this command natively without requiring :xref:`wsl`, see :ref:`installation` for more details.
