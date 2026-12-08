@@ -41,7 +41,10 @@ class JapaneseTokenizer(BaseTokenizer):
         original_pos_tags = []
         pos_tags = []
         for morph in self.morphemes:
-            normalized = morph.surface().replace(" ", "_")
+            normalized = morph.surface().strip()
+            if not normalized:
+                continue
+            normalized = normalized.replace(" ", "_")
             if (
                 morph.part_of_speech()[0] == "補助記号"
                 and normalized
