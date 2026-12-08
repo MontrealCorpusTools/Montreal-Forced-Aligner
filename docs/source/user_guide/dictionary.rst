@@ -255,3 +255,29 @@ Supported phone sets
 ====================
 
 In addition to the basic capabilities, specifying a phone set can aid in creating acoustic models that are better suited to the particular phones, with better contextual questions dependent on the place and manner of articulation for triphone modeling.
+
+.. _other_g2p_tools:
+
+Generated dictionaries from other tools
+=======================================
+
+There are a number of other ways to generate a dictionary if you're starting from scratch.  There may be a usable dictionary available as a TSV file from `wikipron <https://github.com/CUNY-CL/wikipron/tree/master/data/scrape>`_, which can be used as input to :ref:`g2p_model_training` and this G2P model can used to :ref`g2p_dictionary_generating`.
+
+Other tools for generating pronunciation dictionaries include:
+
+* `segments <https://pypi.org/project/segments/>`_ (can use the ``ipa=True`` flag when calling the tokenizer function to parse a string like IPA and better handle diacritics or generate and combine common digraphs in the dictionary for transparent orthographies)
+* `epitran <https://github.com/dmort27/epitran>`_ (generates IPA pronunciations from orthographies)
+* `XPF <https://cohenpr-xpf.github.io/XPF/index.html>`_ (generates IPA pronunciations from orthographies)
+
+If you'd like to create a dictionary from the orthography where each orthographic symbol is a phone, you can use a simple script like:
+
+.. code-block:: python
+
+   with open(output_path, "r", encoding="utf8") as input_f:
+        with open(output_path, "w", encoding="utf8") as output_f:
+            for word in input_f:
+                word = word.strip()
+                if not word:
+                    continue
+                pronunciation = list(word)
+                output_f.write(f"{word} {' '.join(pronunciation)}\n")

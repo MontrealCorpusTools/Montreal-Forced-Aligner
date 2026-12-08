@@ -13,18 +13,12 @@ We have trained several G2P models that are available for download (:xref:`pretr
    these models, please use the the 1.0.1 or 1.1 g2p utilities or retrain a new G2P model following
    :ref:`g2p_model_training`.
 
-.. note::
-
-   You can use the :ref:`mfa find_oovs command <g2p_find_oovs>` to generate a list of OOV items in a corpus and use the ``oovs_found.txt`` file that it generates as input to ``mfa g2p``.
+You can use the :ref:`mfa find_oovs command <g2p_find_oovs>` to generate a list of OOV items in a corpus and use the ``oovs_found.txt`` file that it generates as input to ``mfa g2p``.
 
 
-Pronunciation dictionaries can also be generated from the orthographies of the words themselves, rather than relying on
-a trained G2P model.  This functionality should be reserved for languages with transparent orthographies, close to 1-to-1
-grapheme-to-phoneme mapping.
+.. seealso::
 
-.. note::
-
-   As of version 2.0.6, users on Windows can run this command natively without requiring :xref:`wsl`, see :ref:`installation` for more details.
+   See :ref:`other_g2p_tools` for a number of other ways to generate a dictionary if you're starting from scratch.
 
 Piping stdin/stdout
 -------------------

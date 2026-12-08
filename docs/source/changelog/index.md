@@ -16,7 +16,7 @@
 ### Version 4.0 (Planned for end of 2026)
 
 * Deprecation of legacy model usage
-  * Commands for {ref}`align_hf`, {ref}`adapt_hf`, and {ref}`align_one_hf` will be renamed to {ref}`align`, {ref}`adapt`, and {ref}`align_one` and 3.4 {ref}`align`, {ref}`adapt`, and {ref}`align_one` will be renamed {ref}`align_legacy`, {ref}`adapt_legacy`, and {ref}`align_one_legacy`
+  * Commands for `pretrained_alignment_hf`, `adapt_hf`, and `align_one_hf` will be renamed to `align`, `adapt`, and `align_one` and 3.4 `align`, `adapt`, and `align_one` will be renamed `align_legacy`, `adapt_legacy`, and `align_one_legacy`
 * Refactor and code clean up
 * Broad phone sets with modular implementation of phonological rules
 * Richer lexicon support

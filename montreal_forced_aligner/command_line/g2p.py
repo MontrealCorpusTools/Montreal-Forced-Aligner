@@ -62,7 +62,7 @@ __all__ = ["g2p_cli"]
 @click.option(
     "--include_bracketed",
     is_flag=True,
-    help="Included words enclosed by brackets, job_name.e. [...], (...), <...>.",
+    help="Included words enclosed by brackets, i.e. [...], (...), <...>.",
     default=False,
 )
 @click.option(
