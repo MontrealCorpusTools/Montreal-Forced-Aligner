@@ -1,4 +1,4 @@
-FROM condaforge/mambaforge:22.11.1-4 AS build
+FROM condaforge/miniforge3 AS build
 
 COPY ci/docker_environment.yaml .
 RUN mkdir -p /mfa
